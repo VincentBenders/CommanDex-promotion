@@ -6,7 +6,7 @@ body {
 }
 
 .container {
-    max-width: 900px;
+    max-width: 80%;
     margin: 0 auto;
     padding: 2rem;
 }
@@ -60,13 +60,23 @@ button:hover {
     border-radius: 1rem;
 }
 
+.flex-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
 
 section {
     background: #564035;
     padding: 2rem;
-    margin-bottom: 2rem;
+    margin-bottom: 0;
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+
+    flex: 1 1 calc(50% - 1rem);
+
+    box-sizing: border-box;
 }
 
 h2 {
