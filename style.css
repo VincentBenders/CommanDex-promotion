@@ -2,7 +2,12 @@ body {
     font-family: sans-serif, system-ui;
     line-height: 1.6;
     color: #F4F3EE;
-    background: #272932;
+
+    background: url("./images/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
 }
 
 .container {
@@ -12,9 +17,27 @@ body {
 }
 
 header {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    color: white;
+
+    min-height: 20vh;
+    max-width: 60%;
+    padding: 2rem;
+
     text-align: center;
-    padding: 4rem 0;
     color: #F4F3EE;
+    background: rgba(86, 64, 53, 0.9);
+
+    border-radius: 15px;
+}
+
+
+main {
+    margin-top: 1rem;
 }
 
 h1 {
@@ -67,7 +90,7 @@ button:hover {
 }
 
 section {
-    background: #564035;
+    background: rgba(86, 64, 53, 0.9);
     padding: 2rem;
     margin-bottom: 0;
     border-radius: 12px;
@@ -109,6 +132,12 @@ li {
     font-size: 1rem;
     margin-top: 1rem;
     width: 20rem;
+}
+
+.bracketImage {
+    display: block;
+    width: 100%;
+    border-radius: 1rem;
 }
 
 
